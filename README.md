@@ -64,5 +64,131 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Chowdeck is a company surfaced via the API Evangelist harvest backlog (source: vc-portfolio; backed by y-combinator) and added to the network as a stub for full-pipeline profiling.
-- https://chowdeck.com
+Chowdeck is a food, grocery and local market delivery platform operating primarily in Nigeria and surrounding regions. It connects users with restaurants, pharmacies, local markets, and stores, offering fast delivery of meals, groceries, drinks, medicines, and everyday essentials. The service emphasizes convenience, a wide selection of products, and reliable delivery to enhance everyday shopping experiences for its customers.
+
+**Areas:** Food Delivery · Grocery · Marketplace · Nigeria · E-commerce
+
+## Chowdeck on APIs.io
+
+Everything profiled for Chowdeck is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/chowdeck/](https://apis.io/providers/chowdeck/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [Chowdeck API](https://apis.io/apis/chowdeck/chowdeck-api-2/) — API reference for Chowdeck food delivery platform
+- [Chowdeck API](https://apis.io/apis/chowdeck/chowdeck-api/) — Chowdeck API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-14); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Chowdeck Webhooks](https://apis.io/asyncapis/chowdeck/chowdeck-webhooks/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [PostMerchantDiscountRequest](https://apis.io/schemas/chowdeck/chowdeck-post-merchant-discount-request/)
+- [PostRelayDeliveryFeeRequest](https://apis.io/schemas/chowdeck/chowdeck-post-relay-delivery-fee-request/)
+- [PostRelayDeliveryFeeResponse](https://apis.io/schemas/chowdeck/chowdeck-post-relay-delivery-fee-response/)
+- [PostRelayDeliveryRequest](https://apis.io/schemas/chowdeck/chowdeck-post-relay-delivery-request/)
+- [PostRelayDeliveryResponse](https://apis.io/schemas/chowdeck/chowdeck-post-relay-delivery-response/)
+- [PutMerchantDiscountReferenceRequest](https://apis.io/schemas/chowdeck/chowdeck-put-merchant-discount-reference-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Chowdeck Context](https://apis.io/jsonld/chowdeck/chowdeck-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Chowdeck API Rules](https://apis.io/rules/chowdeck/chowdeck-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Chowdeck Authentication](https://apis.io/security/chowdeck/chowdeck-authentication/)
+- [Chowdeck Domain Security](https://apis.io/security/chowdeck/chowdeck-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://chowdeck.com)
+- [Documentation](https://help.chowdeck.com/)
+- [Getting started](https://chowdeck-api.readme.io/docs/getting-started)
+- [API reference](https://chowdeck-api.readme.io/reference)
+- [Support](https://help.chowdeck.com/en/)
+- [Blog](https://chowdeck.com/blog)
+- [Terms of service](https://chowdeck.com/terms)
+- [Privacy policy](https://chowdeck.com/privacy)
+- [GitHub](https://github.com/chowdeck)
+
+## API Evangelist rating
+
+**Kin Score 49.3** — developing · rubric 0.35.0 · scored 2026-12-14
+
+| Facet | Score |
+|---|---|
+| Discoverability | 67.9 |
+| Contract quality | 64.4 |
+| Contract governance | 79.1 |
+| Operational transparency | 21.4 |
+| Developer ergonomics | 46.5 |
+| Access clarity | 17.0 |
+
+**Agent readiness 35.7** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | verified |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+
+**Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/chowdeck/](https://apis.io/providers/chowdeck/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Chowdeck: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/chowdeck/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
